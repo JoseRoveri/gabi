@@ -1,0 +1,1707 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Gabrielle Silva Estetista em Salto, SP. Design de sobrancelhas, Brow Lamination, design com henna, limpeza de pele e skincare. Consulte nossos serviços e agende seu atendimento."
+    >
+
+    <meta name="theme-color" content="#fffaf7">
+
+    <meta name="color-scheme" content="light">
+
+    <title>
+        Gabrielle Silva Estetista | Sobrancelhas e Cuidados com a Pele
+    </title>
+
+    <link
+        rel="icon"
+        href="assets/favicon.png"
+        type="image/png"
+    >
+
+    <!-- FONTES -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- ESTILOS -->
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- CORREÇÕES DE EXIBIÇÃO DO MAPA -->
+
+    <style>
+
+        /* Localização sempre visível */
+
+        .js .location__content.reveal,
+        .js .location__map-card.reveal {
+            opacity: 1 !important;
+            transform: none !important;
+        }
+
+        /* Área do mapa */
+
+        .location__map-card {
+            background: #ffffff;
+            border: 1px solid #eadcde;
+            border-radius: 12px;
+            overflow: hidden;
+
+            box-shadow:
+                0 18px 50px rgba(90, 48, 63, 0.10);
+        }
+
+        .location__map-frame {
+            width: 100%;
+            height: 370px;
+            min-height: 370px;
+            overflow: hidden;
+            background: #f4ece9;
+        }
+
+        .location__map-frame iframe {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Botões */
+
+        .location__actions {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+        /* Link alternativo */
+
+        .location__map-fallback {
+            padding: 13px 18px;
+            margin: 0;
+
+            background: #fffaf7;
+
+            font-size: 12px;
+            line-height: 1.6;
+            color: #6d5962;
+        }
+
+        .location__map-fallback a {
+            color: #86425d;
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        @media (max-width: 600px) {
+
+            .location__map-frame {
+                height: 310px;
+                min-height: 310px;
+            }
+
+            .location__actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .location__actions .button {
+                width: 100%;
+                justify-content: center;
+            }
+
+        }
+
+    </style>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+        document.documentElement.classList.add("js");
+    </script>
+
+    <script defer src="script.js"></script>
+
+    <!-- COMPARTILHAMENTO -->
+
+    <meta property="og:type" content="website">
+
+    <meta property="og:locale" content="pt_BR">
+
+    <meta
+        property="og:title"
+        content="Gabrielle Silva Estetista | Salto, SP"
+    >
+
+    <meta
+        property="og:description"
+        content="Seu momento de cuidado começa aqui. Conheça nossos procedimentos e agende seu atendimento."
+    >
+
+    <!-- DADOS ESTRUTURADOS -->
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "Gabrielle Silva Estetista",
+        "description": "Design de sobrancelhas e cuidados com a pele em Salto, São Paulo.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Salto",
+            "addressRegion": "SP",
+            "addressCountry": "BR"
+        },
+        "areaServed": "Salto, São Paulo, Brasil"
+    }
+    </script>
+
+</head>
+
+<body>
+
+    <!-- ACESSIBILIDADE -->
+
+    <a class="skip-link" href="#conteudo">
+        Ir para o conteúdo
+    </a>
+
+
+    <!-- =========================================
+         00 - TELA DE ABERTURA
+         ========================================= -->
+
+    <div
+        class="splash"
+        id="splash"
+        aria-label="Apresentação Gabrielle Silva"
+    >
+
+        <div class="splash__inner">
+
+            <span
+                class="ornament ornament--large"
+                aria-hidden="true"
+            >
+                ✦
+            </span>
+
+            <p class="splash__label">
+                SEJA BEM-VINDA
+            </p>
+
+            <p class="splash__brand">
+                Gabrielle <em>Silva</em>
+            </p>
+
+            <p class="splash__profession">
+                ESTETICISTA
+            </p>
+
+            <div
+                class="splash__divider"
+                aria-hidden="true"
+            ></div>
+
+            <div
+                class="splash__track"
+                aria-hidden="true"
+            >
+                <div class="splash__progress"></div>
+            </div>
+
+            <p class="splash__caption">
+                Seu momento de cuidado começa aqui.
+            </p>
+
+            <button
+                class="splash__skip"
+                id="skipSplash"
+                type="button"
+            >
+                Pular apresentação
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         CABEÇALHO E MENU
+         ========================================= -->
+
+    <header class="site-header" id="topo">
+
+        <div class="container site-header__inner">
+
+            <!-- MARCA -->
+
+            <a
+                href="#inicio"
+                class="brand"
+                aria-label="Gabrielle Silva - Início"
+            >
+
+                <span
+                    class="brand__monogram"
+                    aria-hidden="true"
+                >
+                    ✦
+                </span>
+
+                <span class="brand__names">
+
+                    <strong>
+                        Gabrielle Silva
+                    </strong>
+
+                    <small>
+                        ESTETICISTA
+                    </small>
+
+                </span>
+
+            </a>
+
+            <!-- MENU MOBILE -->
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Abrir menu de navegação"
+                aria-controls="mainNav"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- NAVEGAÇÃO -->
+
+            <nav
+                class="nav"
+                id="mainNav"
+                aria-label="Navegação principal"
+            >
+
+                <a
+                    class="nav__link is-active"
+                    href="#inicio"
+                >
+                    Início
+                </a>
+
+                <a
+                    class="nav__link"
+                    href="#servicos"
+                >
+                    Serviços
+                </a>
+
+                <a
+                    class="nav__link"
+                    href="#galeria"
+                >
+                    Galeria
+                </a>
+
+                <a
+                    class="nav__link"
+                    href="#espaco"
+                >
+                    O espaço
+                </a>
+
+                <a
+                    class="nav__link"
+                    href="#sobre"
+                >
+                    Sobre
+                </a>
+
+                <a
+                    class="nav__link"
+                    href="#localizacao"
+                >
+                    Localização
+                </a>
+
+                <a
+                    class="button button--small nav__cta"
+                    href="#contato"
+                    data-whatsapp
+                >
+                    Agendar
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main id="conteudo">
+
+
+        <!-- =====================================
+             01 - INÍCIO
+             ===================================== -->
+
+        <section
+            class="hero"
+            id="inicio"
+            aria-labelledby="heroTitle"
+        >
+
+            <div class="container hero__grid">
+
+                <div class="hero__content">
+
+                    <p class="eyebrow">
+
+                        <span
+                            class="eyebrow__line"
+                        ></span>
+
+                        ESTÉTICA & AUTOCUIDADO · SALTO, SP
+
+                    </p>
+
+                    <h1 id="heroTitle">
+                        O cuidado que
+                        <em>realça</em>
+                        a sua beleza.
+                    </h1>
+
+                    <p class="hero__description">
+                        Um momento dedicado a você.
+                        Conheça os cuidados com
+                        sobrancelhas e pele oferecidos
+                        por Gabrielle Silva em Salto,
+                        São Paulo.
+                    </p>
+
+                    <div class="hero__actions">
+
+                        <a
+                            href="#servicos"
+                            class="button button--primary"
+                        >
+                            Explorar serviços
+                            <span aria-hidden="true">↗</span>
+                        </a>
+
+                        <a
+                            href="#espaco"
+                            class="button button--outline"
+                        >
+                            Conheça o espaço
+                        </a>
+
+                    </div>
+
+                    <div
+                        class="hero__facts"
+                        aria-label="Informações gerais"
+                    >
+
+                        <div class="hero__fact">
+
+                            <span aria-hidden="true">✧</span>
+
+                            <div>
+
+                                <strong>
+                                    5 serviços
+                                </strong>
+
+                                <small>
+                                    Beleza e autocuidado
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                        <span
+                            class="hero__fact-divider"
+                            aria-hidden="true"
+                        ></span>
+
+                        <div class="hero__fact">
+
+                            <span aria-hidden="true">⌖</span>
+
+                            <div>
+
+                                <strong>
+                                    Salto, SP
+                                </strong>
+
+                                <small>
+                                    Onde nos encontrar
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- LOGOMARCA -->
+
+                <div
+                    class="hero__visual"
+                    aria-label="Logomarca Gabrielle Silva Estetista"
+                >
+
+                    <div
+                        class="hero__halo"
+                        aria-hidden="true"
+                    ></div>
+
+                    <div
+                        class="hero__halo hero__halo--outline"
+                        aria-hidden="true"
+                    ></div>
+
+                    <div class="hero__logo-card">
+
+                        <p class="hero__logo-top">
+                            ✦ BEAUTY & SELF-CARE ✦
+                        </p>
+
+                        <img
+                            src="assets/logo-gabrielle.webp"
+                            alt="Logomarca Gabrielle Silva Estetista"
+                            width="1536"
+                            height="1024"
+                            fetchpriority="high"
+                        >
+
+                        <p class="hero__logo-bottom">
+                            SOBRANCELHAS · PELE · SKINCARE
+                        </p>
+
+                    </div>
+
+                    <div
+                        class="hero__seal"
+                        aria-hidden="true"
+                    >
+
+                        <strong>GS</strong>
+                        <small>ESTÉTICA</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero__footer">
+
+                <div class="container hero__footer-inner">
+
+                    <span>
+                        BELEZA EM CADA DETALHE
+                    </span>
+
+                    <a href="#servicos">
+
+                        DESCUBRA NOSSOS SERVIÇOS
+
+                        <span aria-hidden="true">↓</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             02 - SERVIÇOS
+             ===================================== -->
+
+        <section
+            class="section services"
+            id="servicos"
+            aria-labelledby="servicesTitle"
+        >
+
+            <div class="container">
+
+                <div class="section-head section-head--center reveal">
+
+                    <p class="eyebrow eyebrow--center">
+                        DESCUBRA SEU MOMENTO
+                    </p>
+
+                    <h2 id="servicesTitle">
+
+                        O que você procura
+                        <em>hoje?</em>
+
+                    </h2>
+
+                    <p>
+                        Escolha uma categoria e descubra
+                        o cuidado que combina com você.
+                    </p>
+
+                </div>
+
+
+                <!-- FILTROS -->
+
+                <div
+                    class="filters"
+                    role="group"
+                    aria-label="Filtrar serviços"
+                >
+
+                    <button
+                        class="filter is-active"
+                        type="button"
+                        data-filter="todos"
+                        aria-pressed="true"
+                    >
+                        Todos
+                    </button>
+
+                    <button
+                        class="filter"
+                        type="button"
+                        data-filter="sobrancelhas"
+                        aria-pressed="false"
+                    >
+                        Sobrancelhas
+                    </button>
+
+                    <button
+                        class="filter"
+                        type="button"
+                        data-filter="pele"
+                        aria-pressed="false"
+                    >
+                        Pele & Skincare
+                    </button>
+
+                </div>
+
+
+                <div class="section-subhead reveal">
+
+                    <p class="eyebrow">
+                        NOSSOS SERVIÇOS
+                    </p>
+
+                    <h3>
+                        Cuidado em
+                        <em>cada detalhe</em>
+                    </h3>
+
+                    <p>
+                        Conheça os procedimentos
+                        disponíveis e consulte valores
+                        e horários.
+                    </p>
+
+                </div>
+
+
+                <!-- CARDS -->
+
+                <div class="service-grid" id="serviceGrid">
+
+
+                    <!-- 01 - BROW LAMINATION -->
+
+                    <article
+                        class="service-card reveal"
+                        data-category="sobrancelhas"
+                    >
+
+                        <div
+                            class="service-card__media has-photo"
+                            data-photo-slot="brow-lamination"
+                        >
+
+                            <img
+                                src="assets/brow-lamination.jpg"
+                                alt="Resultado de Brow Lamination em sobrancelhas"
+                                loading="lazy"
+                                decoding="async"
+                            >
+
+                            <span
+                                class="service-card__num"
+                                aria-hidden="true"
+                            >
+                                01
+                            </span>
+
+                        </div>
+
+                        <div class="service-card__body">
+
+                            <p class="service-card__category">
+                                SOBRANCELHAS
+                            </p>
+
+                            <h4>
+                                Brow Lamination
+                            </h4>
+
+                            <p>
+                                Técnica de alinhamento e
+                                modelagem dos fios para
+                                valorizar o desenho das
+                                sobrancelhas.
+                            </p>
+
+                        </div>
+
+                        <div class="service-card__bottom">
+
+                            <span>
+                                Valor sob consulta
+                            </span>
+
+                            <a href="#contato" data-whatsapp>
+                                Consultar e agendar ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 02 - DESIGN DE SOBRANCELHAS -->
+
+                    <article
+                        class="service-card reveal"
+                        data-category="sobrancelhas"
+                    >
+
+                        <div
+                            class="service-card__media has-photo"
+                            data-photo-slot="design"
+                        >
+
+                            <img
+                                src="assets/design-sobrancelhas.jpg"
+                                alt="Detalhe de design de sobrancelhas"
+                                loading="lazy"
+                                decoding="async"
+                            >
+
+                            <span
+                                class="service-card__num"
+                                aria-hidden="true"
+                            >
+                                02
+                            </span>
+
+                        </div>
+
+                        <div class="service-card__body">
+
+                            <p class="service-card__category">
+                                SOBRANCELHAS
+                            </p>
+
+                            <h4>
+                                Design de Sobrancelhas
+                            </h4>
+
+                            <p>
+                                Modelagem personalizada
+                                das sobrancelhas para
+                                harmonizar o olhar e
+                                valorizar seus traços.
+                            </p>
+
+                        </div>
+
+                        <div class="service-card__bottom">
+
+                            <span>
+                                Valor sob consulta
+                            </span>
+
+                            <a href="#contato" data-whatsapp>
+                                Consultar e agendar ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 03 - DESIGN COM HENNA -->
+
+                    <article
+                        class="service-card reveal"
+                        data-category="sobrancelhas"
+                    >
+
+                        <div
+                            class="service-card__media has-photo"
+                            data-photo-slot="henna"
+                        >
+
+                            <img
+                                src="assets/design-henna.jpg"
+                                alt="Sobrancelhas com design e henna"
+                                loading="lazy"
+                                decoding="async"
+                            >
+
+                            <span
+                                class="service-card__num"
+                                aria-hidden="true"
+                            >
+                                03
+                            </span>
+
+                        </div>
+
+                        <div class="service-card__body">
+
+                            <p class="service-card__category">
+                                SOBRANCELHAS
+                            </p>
+
+                            <h4>
+                                Design com Henna
+                            </h4>
+
+                            <p>
+                                Design aliado à aplicação
+                                de henna para destacar
+                                visualmente o formato
+                                das sobrancelhas.
+                            </p>
+
+                        </div>
+
+                        <div class="service-card__bottom">
+
+                            <span>
+                                Valor sob consulta
+                            </span>
+
+                            <a href="#contato" data-whatsapp>
+                                Consultar e agendar ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 04 - LIMPEZA DE PELE -->
+
+                    <article
+                        class="service-card reveal"
+                        data-category="pele"
+                    >
+
+                        <div
+                            class="service-card__media has-photo"
+                            data-photo-slot="limpeza"
+                        >
+
+                            <img
+                                src="assets/limpeza-pele.jpg"
+                                alt="Fotografia de tratamento de limpeza de pele"
+                                loading="lazy"
+                                decoding="async"
+                            >
+
+                            <span
+                                class="service-card__num"
+                                aria-hidden="true"
+                            >
+                                04
+                            </span>
+
+                        </div>
+
+                        <div class="service-card__body">
+
+                            <p class="service-card__category">
+                                CUIDADOS COM A PELE
+                            </p>
+
+                            <h4>
+                                Limpeza de Pele
+                            </h4>
+
+                            <p>
+                                Um momento dedicado à
+                                higienização e ao cuidado
+                                estético da pele.
+                            </p>
+
+                        </div>
+
+                        <div class="service-card__bottom">
+
+                            <span>
+                                Valor sob consulta
+                            </span>
+
+                            <a href="#contato" data-whatsapp>
+                                Consultar e agendar ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 05 - CONSULTORIA SKINCARE -->
+
+                    <article
+                        class="service-card reveal"
+                        data-category="pele"
+                    >
+
+                        <div
+                            class="service-card__media has-photo"
+                            data-photo-slot="skincare"
+                        >
+
+                            <img
+                                src="assets/consultoria-skincare.jpg"
+                                alt="Imagem da consultoria de skincare"
+                                loading="lazy"
+                                decoding="async"
+                            >
+
+                            <span
+                                class="service-card__num"
+                                aria-hidden="true"
+                            >
+                                05
+                            </span>
+
+                        </div>
+
+                        <div class="service-card__body">
+
+                            <p class="service-card__category">
+                                SKINCARE
+                            </p>
+
+                            <h4>
+                                Consultoria de Skincare
+                            </h4>
+
+                            <p>
+                                Orientações individualizadas
+                                para organizar uma rotina
+                                de cuidado com a pele.
+                            </p>
+
+                        </div>
+
+                        <div class="service-card__bottom">
+
+                            <span>
+                                Valor sob consulta
+                            </span>
+
+                            <a href="#contato" data-whatsapp>
+                                Consultar e agendar ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             03 - GALERIA
+             ===================================== -->
+
+        <section
+            class="section gallery"
+            id="galeria"
+            aria-labelledby="galleryTitle"
+        >
+
+            <div class="container">
+
+                <div class="section-head section-head--center reveal">
+
+                    <p class="eyebrow eyebrow--center">
+                        GALERIA
+                    </p>
+
+                    <h2 id="galleryTitle">
+
+                        Detalhes que fazem a
+                        <em>diferença.</em>
+
+                    </h2>
+
+                    <p>
+                        Alguns dos cuidados realizados,
+                        apresentados com carinho em
+                        cada detalhe.
+                    </p>
+
+                </div>
+
+
+                <div class="gallery__grid">
+
+                    <div
+                        class="gallery__item reveal has-photo"
+                        data-photo-slot="resultado-1"
+                    >
+
+                        <img
+                            src="assets/brow-lamination.jpg"
+                            alt="Fotografia de resultado de Brow Lamination"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
+
+
+                    <div
+                        class="gallery__item reveal has-photo"
+                        data-photo-slot="resultado-2"
+                    >
+
+                        <img
+                            src="assets/design-henna.jpg"
+                            alt="Fotografia de resultado de design com henna"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
+
+
+                    <div
+                        class="gallery__item reveal has-photo"
+                        data-photo-slot="resultado-3"
+                    >
+
+                        <img
+                            src="assets/limpeza-pele.jpg"
+                            alt="Fotografia de limpeza de pele"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <p class="gallery__note">
+                    As fotografias mostram exemplos de
+                    procedimentos. Os resultados podem
+                    variar conforme cada pessoa.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             04 - NOSSO ESPAÇO
+             ===================================== -->
+
+        <section
+            class="section studio"
+            id="espaco"
+            aria-labelledby="studioTitle"
+        >
+
+            <div class="container studio__grid">
+
+                <div class="studio__photos reveal">
+
+                    <!-- FOTO PRINCIPAL -->
+
+                    <div
+                        class="studio__photo studio__photo--main has-photo"
+                        data-photo-slot="espaco-principal"
+                    >
+
+                        <img
+                            src="assets/espaco-principal.jpg"
+                            alt="Sala de atendimento da Gabrielle Silva Estetista"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </div>
+
+
+                    <!-- IMAGEM SECUNDÁRIA -->
+
+                    <div
+                        class="studio__photo studio__photo--detail has-photo"
+                        data-photo-slot="espaco-detalhe"
+                    >
+
+                        <img
+                            src="assets/espaco-detalhe.jpg"
+                            alt="Imagem ilustrativa inspirada em detalhes de uma sala de estética"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <span class="studio__illustration-badge">
+                            Imagem ilustrativa
+                        </span>
+
+                    </div>
+
+
+                    <div
+                        class="studio__stamp"
+                        aria-hidden="true"
+                    >
+                        GS
+                        <small>ESTÉTICA</small>
+                    </div>
+
+                </div>
+
+
+                <div class="studio__content reveal">
+
+                    <p class="eyebrow">
+                        CONHEÇA NOSSO ESPAÇO
+                    </p>
+
+                    <h2 id="studioTitle">
+
+                        Um lugar para o seu
+                        <em>momento de cuidado.</em>
+
+                    </h2>
+
+                    <p>
+                        Um ambiente pensado para você
+                        dedicar um tempo aos cuidados
+                        com sua beleza, com atendimento
+                        em Salto, São Paulo.
+                    </p>
+
+                    <p>
+                        Conheça o espaço de atendimento
+                        da Gabrielle. A imagem complementar
+                        é ilustrativa e foi criada apenas
+                        para compor esta apresentação.
+                    </p>
+
+                    <!-- LINK DIRETO PARA A ROTA -->
+
+                    <a
+                        class="text-link"
+                        href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Estado%20da%20Bahia%2C%20337%2C%20Salto%2C%20SP%2C%20Brasil"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+
+                        Veja como chegar
+
+                        <span aria-hidden="true">
+                            ↗
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             05 - SOBRE A GABRIELLE
+             ===================================== -->
+
+        <section
+            class="section about"
+            id="sobre"
+            aria-labelledby="aboutTitle"
+        >
+
+            <div class="container about__grid">
+
+                <div
+                    class="about__picture reveal has-photo"
+                    data-photo-slot="retrato-gabrielle"
+                >
+
+                    <img
+                        src="assets/gabrielle-retrato.jpg"
+                        alt="Retrato de Gabrielle Silva, profissional de estética"
+                        loading="lazy"
+                        decoding="async"
+                    >
+
+                </div>
+
+
+                <div class="about__content reveal">
+
+                    <p class="eyebrow">
+                        SOBRE A PROFISSIONAL
+                    </p>
+
+                    <h2 id="aboutTitle">
+
+                        Mais que beleza.
+
+                        <em>Um momento seu.</em>
+
+                    </h2>
+
+                    <p>
+                        Gabrielle Silva é a profissional
+                        à frente do espaço Gabrielle
+                        Silva Estetista, em Salto,
+                        São Paulo.
+                    </p>
+
+                    <p>
+                        Sua proposta é valorizar a beleza
+                        de cada pessoa por meio de cuidados
+                        com as sobrancelhas e a pele,
+                        oferecendo momentos dedicados
+                        ao autocuidado.
+                    </p>
+
+                    <div class="about__tags">
+
+                        <span>✦ Sobrancelhas</span>
+
+                        <span>✦ Pele</span>
+
+                        <span>✦ Skincare</span>
+
+                    </div>
+
+                    <a
+                        class="button button--primary"
+                        href="#contato"
+                        data-whatsapp
+                    >
+
+                        Consultar atendimento
+
+                        <span aria-hidden="true">
+                            ↗
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             06 - LOCALIZAÇÃO CORRIGIDA
+             ===================================== -->
+
+        <section
+            class="section location"
+            id="localizacao"
+            aria-labelledby="locationTitle"
+        >
+
+            <div class="container location__grid">
+
+
+                <!-- INFORMAÇÕES DO ENDEREÇO -->
+
+                <div class="location__content reveal">
+
+                    <p class="eyebrow">
+                        LOCALIZAÇÃO & ACESSO
+                    </p>
+
+                    <h2 id="locationTitle">
+
+                        Seu momento de cuidado
+
+                        <em>começa aqui.</em>
+
+                    </h2>
+
+                    <p>
+                        Nosso espaço de atendimento
+                        fica em Salto, São Paulo.
+                        Confira a região no mapa
+                        e combine seu horário
+                        com antecedência.
+                    </p>
+
+
+                    <!-- CARTÃO DO ENDEREÇO -->
+
+                    <div class="location__address-card">
+
+                        <span
+                            class="location__address-icon"
+                            aria-hidden="true"
+                        >
+                            ⌖
+                        </span>
+
+                        <div class="location__address-info">
+
+                            <span>
+                                ONDE ESTAMOS
+                            </span>
+
+                            <address id="enderecoEstudio">
+                                Rua Estado da Bahia, 337,
+                                Salto, SP, Brasil
+                            </address>
+
+                            <small>
+                                Atendimentos mediante agendamento.
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- BOTÕES -->
+
+                    <div class="location__actions">
+
+
+                        <!-- ROTA DIRETA PELO GOOGLE MAPS -->
+
+                        <a
+                            id="comoChegar"
+                            class="button button--primary"
+                            href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Estado%20da%20Bahia%2C%20337%2C%20Salto%2C%20SP%2C%20Brasil"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+
+                            Como chegar
+
+                            <span aria-hidden="true">
+                                ↗
+                            </span>
+
+                        </a>
+
+
+                        <!-- AGENDAMENTO -->
+
+                        <a
+                            class="button button--outline"
+                            href="#contato"
+                            data-whatsapp
+                        >
+
+                            Falar com Gabrielle
+
+                            <span aria-hidden="true">
+                                ↗
+                            </span>
+
+                        </a>
+
+                    </div>
+
+
+                    <p
+                        class="location__tip"
+                        id="locationTip"
+                    >
+
+                        Confirme o endereço e o horário
+                        do atendimento com a Gabrielle
+                        antes da visita.
+
+                    </p>
+
+                </div>
+
+
+                <!-- GOOGLE MAPS -->
+
+                <div class="location__map-card reveal">
+
+                    <!-- CABEÇALHO DO MAPA -->
+
+                    <div class="location__map-header">
+
+                        <span
+                            class="location__pin"
+                            aria-hidden="true"
+                        >
+                            ⌖
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Gabrielle Silva Estetista
+                            </strong>
+
+                            <small>
+                                Salto · São Paulo
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MAPA INCORPORADO -->
+
+                    <div class="location__map-frame">
+
+                        <iframe
+                            id="mapaGabrielle"
+                            title="Mapa do endereço informado para Gabrielle Silva Estetista"
+                            src="https://www.google.com/maps?q=Rua%20Estado%20da%20Bahia%2C%20337%2C%20Salto%2C%20SP%2C%20Brasil&amp;z=16&amp;output=embed"
+                            width="100%"
+                            height="370"
+                            style="border: 0;"
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen
+                        >
+                        </iframe>
+
+                    </div>
+
+
+                    <!-- ALTERNATIVA CASO O MAPA FALHE -->
+
+                    <p class="location__map-fallback">
+
+                        Se o mapa não carregar,
+
+                        <a
+                            href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Estado%20da%20Bahia%2C%20337%2C%20Salto%2C%20SP%2C%20Brasil"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+
+                            abra a rota diretamente
+                            no Google Maps ↗
+
+                        </a>
+
+                    </p>
+
+
+                    <!-- RODAPÉ DO MAPA -->
+
+                    <div class="location__map-footer">
+
+                        <span
+                            class="location__status-dot"
+                            aria-hidden="true"
+                        ></span>
+
+                        <span>
+                            Mapa interativo · Google Maps
+                        </span>
+
+                        <span aria-hidden="true">
+                            ↗
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             07 - CONTATO E AGENDAMENTO
+             ===================================== -->
+
+        <section
+            class="contact"
+            id="contato"
+            aria-labelledby="contactTitle"
+        >
+
+            <div class="container contact__inner reveal">
+
+                <p class="eyebrow eyebrow--light">
+
+                    GABRIELLE SILVA ESTETICISTA
+
+                </p>
+
+                <h2 id="contactTitle">
+
+                    Reserve um momento
+
+                    <em>para você.</em>
+
+                </h2>
+
+                <p>
+                    Entre em contato para consultar
+                    valores, horários e informações
+                    sobre os procedimentos.
+                </p>
+
+                <a
+                    class="button button--light"
+                    href="#contato"
+                    data-whatsapp
+                >
+
+                    Agendar pelo WhatsApp
+
+                    <span aria-hidden="true">
+                        ↗
+                    </span>
+
+                </a>
+
+                <small>
+                    Atendimento mediante agendamento.
+                    Consulte os horários disponíveis.
+                </small>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         08 - RODAPÉ
+         ========================================= -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer__grid">
+
+                <!-- MARCA -->
+
+                <div>
+
+                    <a
+                        class="brand brand--light"
+                        href="#inicio"
+                    >
+
+                        <span
+                            class="brand__monogram"
+                            aria-hidden="true"
+                        >
+                            ✦
+                        </span>
+
+                        <span class="brand__names">
+
+                            <strong>
+                                Gabrielle Silva
+                            </strong>
+
+                            <small>
+                                ESTETICISTA
+                            </small>
+
+                        </span>
+
+                    </a>
+
+                    <p>
+                        Beleza e cuidados com a pele
+                        em Salto, São Paulo.
+                    </p>
+
+                </div>
+
+
+                <!-- NAVEGAÇÃO -->
+
+                <div>
+
+                    <h3>
+                        Navegação
+                    </h3>
+
+                    <a href="#inicio">Início</a>
+
+                    <a href="#servicos">Serviços</a>
+
+                    <a href="#galeria">Galeria</a>
+
+                    <a href="#espaco">Nosso espaço</a>
+
+                    <a href="#sobre">Sobre</a>
+
+                    <a href="#localizacao">Localização</a>
+
+                </div>
+
+
+                <!-- ATENDIMENTO -->
+
+                <div>
+
+                    <h3>
+                        Atendimento
+                    </h3>
+
+                    <p>
+                        Salto, São Paulo
+                    </p>
+
+                    <p>
+                        Consulte os horários disponíveis
+                        e agende pelo WhatsApp.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer__bottom">
+
+                <small>
+
+                    © <span id="currentYear">2026</span>
+
+                    Gabrielle Silva Estetista.
+
+                    Todos os direitos reservados.
+
+                </small>
+
+                <a href="#inicio">
+                    Voltar ao topo ↑
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         09 - NOTIFICAÇÕES
+         ========================================= -->
+
+    <div
+        class="toast"
+        id="siteToast"
+        role="status"
+        aria-live="polite"
+        hidden
+    ></div>
+
+
+    <!-- =========================================
+         10 - WHATSAPP FLUTUANTE
+         ========================================= -->
+
+    <a
+        class="whatsapp-float"
+        href="#contato"
+        data-whatsapp
+        aria-label="Falar com Gabrielle pelo WhatsApp"
+        title="Falar pelo WhatsApp"
+    >
+
+        <svg
+            viewBox="0 0 32 32"
+            aria-hidden="true"
+            focusable="false"
+        >
+
+            <path
+                fill="currentColor"
+                d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.7-1.8A13 13 0 1 0 16 3Zm0 23.5a10.4 10.4 0 0 1-5.3-1.4l-.4-.3-4 .9 1-3.8-.3-.4A10.5 10.5 0 1 1 16 26.5Zm5.9-7.7c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.7.2-.2.4-.8 1.1-1 1.3-.2.2-.3.3-.6.1-.4-.2-1.5-.5-2.8-1.7-1-.9-1.7-2-1.9-2.4-.2-.3 0-.5.2-.7l.5-.6c.2-.2.3-.4.4-.6.1-.2.1-.4 0-.6-.1-.2-.7-1.8-1-2.4-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 3 0 1.8 1.3 3.5 1.5 3.7.2.2 2.5 3.8 6.1 5.3.9.4 1.6.6 2.1.7.9.3 1.7.2 2.3.2.7-.1 2-.8 2.2-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4Z"
+            ></path>
+
+        </svg>
+
+        <span class="whatsapp-float__text">
+            Agendar
+        </span>
+
+    </a>
+
+</body>
+</html>
