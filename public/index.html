@@ -1,78 +1,44 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <title>Gabrielle Silva Estetista | Sobrancelhas e Cuidados com a Pele</title>
 
-    <meta
-        name="description"
-        content="Gabrielle Silva Estetista em Salto, SP. Design de sobrancelhas, Brow Lamination, design com henna, limpeza de pele e skincare. Consulte nossos serviços e agende seu atendimento."
-    >
-
+    <meta name="description"
+        content="Gabrielle Silva Estetista em Salto, SP. Design de sobrancelhas, Brow Lamination, design com henna, limpeza de pele e skincare. Consulte os serviços e agende seu atendimento.">
     <meta name="theme-color" content="#fffaf7">
-
     <meta name="color-scheme" content="light">
 
-    <title>
-        Gabrielle Silva Estetista | Sobrancelhas e Cuidados com a Pele
-    </title>
-
-    <link
-        rel="icon"
-        href="assets/favicon.png"
-        type="image/png"
-    >
+    <!-- FAVICON -->
+    <link rel="icon" href="assets/logo-gabrielle.PNG" type="image/png">
 
     <!-- FONTES -->
-
-    <link
-        rel="preconnect"
-        href="https://fonts.googleapis.com"
-    >
-
-    <link
-        rel="preconnect"
-        href="https://fonts.gstatic.com"
-        crossorigin
-    >
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap"
-        rel="stylesheet"
-    >
+        rel="stylesheet">
 
-    <!-- ESTILOS -->
-
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- CORREÇÕES DE EXIBIÇÃO DO MAPA -->
-
+    <!-- AJUSTES DA LOCALIZAÇÃO -->
     <style>
-
-        /* Localização sempre visível */
-
         .js .location__content.reveal,
         .js .location__map-card.reveal {
             opacity: 1 !important;
             transform: none !important;
         }
 
-        /* Área do mapa */
-
         .location__map-card {
             background: #ffffff;
             border: 1px solid #eadcde;
             border-radius: 12px;
             overflow: hidden;
-
-            box-shadow:
-                0 18px 50px rgba(90, 48, 63, 0.10);
+            box-shadow: 0 18px 50px rgba(90, 48, 63, 0.10);
         }
 
         .location__map-frame {
@@ -90,8 +56,6 @@
             border: none;
         }
 
-        /* Botões */
-
         .location__actions {
             display: flex;
             align-items: center;
@@ -100,14 +64,10 @@
             margin-top: 24px;
         }
 
-        /* Link alternativo */
-
         .location__map-fallback {
             padding: 13px 18px;
             margin: 0;
-
             background: #fffaf7;
-
             font-size: 12px;
             line-height: 1.6;
             color: #6d5962;
@@ -121,7 +81,6 @@
         }
 
         @media (max-width: 600px) {
-
             .location__map-frame {
                 height: 310px;
                 min-height: 310px;
@@ -136,37 +95,23 @@
                 width: 100%;
                 justify-content: center;
             }
-
         }
-
     </style>
 
     <!-- JAVASCRIPT -->
-
     <script>
         document.documentElement.classList.add("js");
     </script>
-
     <script defer src="script.js"></script>
 
     <!-- COMPARTILHAMENTO -->
-
     <meta property="og:type" content="website">
-
     <meta property="og:locale" content="pt_BR">
-
-    <meta
-        property="og:title"
-        content="Gabrielle Silva Estetista | Salto, SP"
-    >
-
-    <meta
-        property="og:description"
-        content="Seu momento de cuidado começa aqui. Conheça nossos procedimentos e agende seu atendimento."
-    >
+    <meta property="og:title" content="Gabrielle Silva Estetista | Salto, SP">
+    <meta property="og:description"
+        content="Seu momento de cuidado começa aqui. Conheça nossos procedimentos e agende seu atendimento.">
 
     <!-- DADOS ESTRUTURADOS -->
-
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -182,40 +127,28 @@
         "areaServed": "Salto, São Paulo, Brasil"
     }
     </script>
-
 </head>
 
 <body>
 
     <!-- ACESSIBILIDADE -->
-
     <a class="skip-link" href="#conteudo">
         Ir para o conteúdo
     </a>
 
-
-    <!-- =========================================
+    <!-- ======================================
          00 - TELA DE ABERTURA
-         ========================================= -->
+         ====================================== -->
 
-    <div
-        class="splash"
-        id="splash"
-        aria-label="Apresentação Gabrielle Silva"
-    >
+    <div class="splash" id="splash" aria-label="Apresentação Gabrielle Silva">
 
         <div class="splash__inner">
 
-            <span
-                class="ornament ornament--large"
-                aria-hidden="true"
-            >
+            <span class="ornament ornament--large" aria-hidden="true">
                 ✦
             </span>
 
-            <p class="splash__label">
-                SEJA BEM-VINDA
-            </p>
+            <p class="splash__label">SEJA BEM-VINDA</p>
 
             <p class="splash__brand">
                 Gabrielle <em>Silva</em>
@@ -225,15 +158,9 @@
                 ESTETICISTA
             </p>
 
-            <div
-                class="splash__divider"
-                aria-hidden="true"
-            ></div>
+            <div class="splash__divider" aria-hidden="true"></div>
 
-            <div
-                class="splash__track"
-                aria-hidden="true"
-            >
+            <div class="splash__track" aria-hidden="true">
                 <div class="splash__progress"></div>
             </div>
 
@@ -241,11 +168,7 @@
                 Seu momento de cuidado começa aqui.
             </p>
 
-            <button
-                class="splash__skip"
-                id="skipSplash"
-                type="button"
-            >
+            <button class="splash__skip" id="skipSplash" type="button">
                 Pular apresentação
             </button>
 
@@ -253,116 +176,45 @@
 
     </div>
 
-
-    <!-- =========================================
-         CABEÇALHO E MENU
-         ========================================= -->
+    <!-- ======================================
+         CABEÇALHO
+         ====================================== -->
 
     <header class="site-header" id="topo">
 
         <div class="container site-header__inner">
 
-            <!-- MARCA -->
+            <a href="#inicio" class="brand" aria-label="Gabrielle Silva - Início">
 
-            <a
-                href="#inicio"
-                class="brand"
-                aria-label="Gabrielle Silva - Início"
-            >
-
-                <span
-                    class="brand__monogram"
-                    aria-hidden="true"
-                >
+                <span class="brand__monogram" aria-hidden="true">
                     ✦
                 </span>
 
                 <span class="brand__names">
-
-                    <strong>
-                        Gabrielle Silva
-                    </strong>
-
-                    <small>
-                        ESTETICISTA
-                    </small>
-
+                    <strong>Gabrielle Silva</strong>
+                    <small>ESTETICISTA</small>
                 </span>
 
             </a>
 
-            <!-- MENU MOBILE -->
-
-            <button
-                class="menu-toggle"
-                id="menuToggle"
-                type="button"
-                aria-label="Abrir menu de navegação"
-                aria-controls="mainNav"
-                aria-expanded="false"
-            >
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu de navegação"
+                aria-controls="mainNav" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
 
-            <!-- NAVEGAÇÃO -->
+            <nav class="nav" id="mainNav" aria-label="Navegação principal">
 
-            <nav
-                class="nav"
-                id="mainNav"
-                aria-label="Navegação principal"
-            >
+                <a class="nav__link is-active" href="#inicio">Início</a>
+                <a class="nav__link" href="#servicos">Serviços</a>
+                <a class="nav__link" href="#galeria">Galeria</a>
+                <a class="nav__link" href="#espaco">O espaço</a>
+                <a class="nav__link" href="#sobre">Sobre</a>
+                <a class="nav__link" href="#localizacao">Localização</a>
 
-                <a
-                    class="nav__link is-active"
-                    href="#inicio"
-                >
-                    Início
-                </a>
-
-                <a
-                    class="nav__link"
-                    href="#servicos"
-                >
-                    Serviços
-                </a>
-
-                <a
-                    class="nav__link"
-                    href="#galeria"
-                >
-                    Galeria
-                </a>
-
-                <a
-                    class="nav__link"
-                    href="#espaco"
-                >
-                    O espaço
-                </a>
-
-                <a
-                    class="nav__link"
-                    href="#sobre"
-                >
-                    Sobre
-                </a>
-
-                <a
-                    class="nav__link"
-                    href="#localizacao"
-                >
-                    Localização
-                </a>
-
-                <a
-                    class="button button--small nav__cta"
-                    href="#contato"
-                    data-whatsapp
-                >
-                    Agendar
-                    <span aria-hidden="true">↗</span>
+                <a class="button button--small nav__cta" href="#contato" data-whatsapp>
+                    Agendar <span aria-hidden="true">↗</span>
                 </a>
 
             </nav>
@@ -371,32 +223,21 @@
 
     </header>
 
-
     <main id="conteudo">
 
-
-        <!-- =====================================
+        <!-- ======================================
              01 - INÍCIO
-             ===================================== -->
+             ====================================== -->
 
-        <section
-            class="hero"
-            id="inicio"
-            aria-labelledby="heroTitle"
-        >
+        <section class="hero" id="inicio" aria-labelledby="heroTitle">
 
             <div class="container hero__grid">
 
                 <div class="hero__content">
 
                     <p class="eyebrow">
-
-                        <span
-                            class="eyebrow__line"
-                        ></span>
-
+                        <span class="eyebrow__line"></span>
                         ESTÉTICA & AUTOCUIDADO · SALTO, SP
-
                     </p>
 
                     <h1 id="heroTitle">
@@ -407,73 +248,46 @@
 
                     <p class="hero__description">
                         Um momento dedicado a você.
-                        Conheça os cuidados com
-                        sobrancelhas e pele oferecidos
-                        por Gabrielle Silva em Salto,
+                        Conheça os cuidados com sobrancelhas e pele
+                        oferecidos por Gabrielle Silva em Salto,
                         São Paulo.
                     </p>
 
                     <div class="hero__actions">
 
-                        <a
-                            href="#servicos"
-                            class="button button--primary"
-                        >
+                        <a href="#servicos" class="button button--primary">
                             Explorar serviços
                             <span aria-hidden="true">↗</span>
                         </a>
 
-                        <a
-                            href="#espaco"
-                            class="button button--outline"
-                        >
+                        <a href="#espaco" class="button button--outline">
                             Conheça o espaço
                         </a>
 
                     </div>
 
-                    <div
-                        class="hero__facts"
-                        aria-label="Informações gerais"
-                    >
+                    <div class="hero__facts" aria-label="Informações gerais">
 
                         <div class="hero__fact">
 
                             <span aria-hidden="true">✧</span>
 
                             <div>
-
-                                <strong>
-                                    5 serviços
-                                </strong>
-
-                                <small>
-                                    Beleza e autocuidado
-                                </small>
-
+                                <strong>5 serviços</strong>
+                                <small>Beleza e autocuidado</small>
                             </div>
 
                         </div>
 
-                        <span
-                            class="hero__fact-divider"
-                            aria-hidden="true"
-                        ></span>
+                        <span class="hero__fact-divider" aria-hidden="true"></span>
 
                         <div class="hero__fact">
 
                             <span aria-hidden="true">⌖</span>
 
                             <div>
-
-                                <strong>
-                                    Salto, SP
-                                </strong>
-
-                                <small>
-                                    Onde nos encontrar
-                                </small>
-
+                                <strong>Salto, SP</strong>
+                                <small>Onde nos encontrar</small>
                             </div>
 
                         </div>
@@ -482,23 +296,12 @@
 
                 </div>
 
-
                 <!-- LOGOMARCA -->
 
-                <div
-                    class="hero__visual"
-                    aria-label="Logomarca Gabrielle Silva Estetista"
-                >
+                <div class="hero__visual" aria-label="Logomarca Gabrielle Silva Estetista">
 
-                    <div
-                        class="hero__halo"
-                        aria-hidden="true"
-                    ></div>
-
-                    <div
-                        class="hero__halo hero__halo--outline"
-                        aria-hidden="true"
-                    ></div>
+                    <div class="hero__halo" aria-hidden="true"></div>
+                    <div class="hero__halo hero__halo--outline" aria-hidden="true"></div>
 
                     <div class="hero__logo-card">
 
@@ -506,13 +309,8 @@
                             ✦ BEAUTY & SELF-CARE ✦
                         </p>
 
-                        <img
-                            src="assets/logo-gabrielle.PNG"
-                            alt="Logomarca Gabrielle Silva Estetista"
-                            width="1536"
-                            height="1024"
-                            fetchpriority="high"
-                        >
+                        <img src="assets/logo-gabrielle.PNG" alt="Logomarca Gabrielle Silva Estetista" width="1536"
+                            height="1024" fetchpriority="high">
 
                         <p class="hero__logo-bottom">
                             SOBRANCELHAS · PELE · SKINCARE
@@ -520,35 +318,24 @@
 
                     </div>
 
-                    <div
-                        class="hero__seal"
-                        aria-hidden="true"
-                    >
-
+                    <div class="hero__seal" aria-hidden="true">
                         <strong>GS</strong>
                         <small>ESTÉTICA</small>
-
                     </div>
 
                 </div>
 
             </div>
 
-
             <div class="hero__footer">
 
                 <div class="container hero__footer-inner">
 
-                    <span>
-                        BELEZA EM CADA DETALHE
-                    </span>
+                    <span>BELEZA EM CADA DETALHE</span>
 
                     <a href="#servicos">
-
                         DESCUBRA NOSSOS SERVIÇOS
-
                         <span aria-hidden="true">↓</span>
-
                     </a>
 
                 </div>
@@ -557,16 +344,11 @@
 
         </section>
 
-
-        <!-- =====================================
+        <!-- ======================================
              02 - SERVIÇOS
-             ===================================== -->
+             ====================================== -->
 
-        <section
-            class="section services"
-            id="servicos"
-            aria-labelledby="servicesTitle"
-        >
+        <section class="section services" id="servicos" aria-labelledby="servicesTitle">
 
             <div class="container">
 
@@ -577,10 +359,8 @@
                     </p>
 
                     <h2 id="servicesTitle">
-
                         O que você procura
                         <em>hoje?</em>
-
                     </h2>
 
                     <p>
@@ -590,50 +370,27 @@
 
                 </div>
 
-
                 <!-- FILTROS -->
 
-                <div
-                    class="filters"
-                    role="group"
-                    aria-label="Filtrar serviços"
-                >
+                <div class="filters" role="group" aria-label="Filtrar serviços">
 
-                    <button
-                        class="filter is-active"
-                        type="button"
-                        data-filter="todos"
-                        aria-pressed="true"
-                    >
+                    <button class="filter is-active" type="button" data-filter="todos" aria-pressed="true">
                         Todos
                     </button>
 
-                    <button
-                        class="filter"
-                        type="button"
-                        data-filter="sobrancelhas"
-                        aria-pressed="false"
-                    >
+                    <button class="filter" type="button" data-filter="sobrancelhas" aria-pressed="false">
                         Sobrancelhas
                     </button>
 
-                    <button
-                        class="filter"
-                        type="button"
-                        data-filter="pele"
-                        aria-pressed="false"
-                    >
+                    <button class="filter" type="button" data-filter="pele" aria-pressed="false">
                         Pele & Skincare
                     </button>
 
                 </div>
 
-
                 <div class="section-subhead reveal">
 
-                    <p class="eyebrow">
-                        NOSSOS SERVIÇOS
-                    </p>
+                    <p class="eyebrow">NOSSOS SERVIÇOS</p>
 
                     <h3>
                         Cuidado em
@@ -641,42 +398,24 @@
                     </h3>
 
                     <p>
-                        Conheça os procedimentos
-                        disponíveis e consulte valores
-                        e horários.
+                        Conheça os procedimentos disponíveis
+                        e consulte valores e horários.
                     </p>
 
                 </div>
 
-
-                <!-- CARDS -->
-
                 <div class="service-grid" id="serviceGrid">
 
+                    <!-- BROW LAMINATION -->
 
-                    <!-- 01 - BROW LAMINATION -->
+                    <article class="service-card reveal" data-category="sobrancelhas">
 
-                    <article
-                        class="service-card reveal"
-                        data-category="sobrancelhas"
-                    >
+                        <div class="service-card__media has-photo" data-photo-slot="brow-lamination">
 
-                        <div
-                            class="service-card__media has-photo"
-                            data-photo-slot="brow-lamination"
-                        >
+                            <img src="assets/brow-lamination.jpeg" alt="Resultado de Brow Lamination em sobrancelhas"
+                                loading="lazy" decoding="async">
 
-                            <img
-                                src="assets/brow-lamination.jpeg"
-                                alt="Resultado de Brow Lamination em sobrancelhas"
-                                loading="lazy"
-                                decoding="async"
-                            >
-
-                            <span
-                                class="service-card__num"
-                                aria-hidden="true"
-                            >
+                            <span class="service-card__num" aria-hidden="true">
                                 01
                             </span>
 
@@ -688,57 +427,35 @@
                                 SOBRANCELHAS
                             </p>
 
-                            <h4>
-                                Brow Lamination
-                            </h4>
+                            <h4>Brow Lamination</h4>
 
                             <p>
-                                Técnica de alinhamento e
-                                modelagem dos fios para
-                                valorizar o desenho das
-                                sobrancelhas.
+                                Técnica de alinhamento e modelagem
+                                dos fios para valorizar o desenho
+                                das sobrancelhas.
                             </p>
 
                         </div>
 
                         <div class="service-card__bottom">
-
-                            <span>
-                                Valor sob consulta
-                            </span>
-
+                            <span>Valor sob consulta</span>
                             <a href="#contato" data-whatsapp>
                                 Consultar e agendar ↗
                             </a>
-
                         </div>
 
                     </article>
 
+                    <!-- DESIGN DE SOBRANCELHAS -->
 
-                    <!-- 02 - DESIGN DE SOBRANCELHAS -->
+                    <article class="service-card reveal" data-category="sobrancelhas">
 
-                    <article
-                        class="service-card reveal"
-                        data-category="sobrancelhas"
-                    >
+                        <div class="service-card__media has-photo" data-photo-slot="design">
 
-                        <div
-                            class="service-card__media has-photo"
-                            data-photo-slot="design"
-                        >
+                            <img src="assets/design-sobrancelhas.jpeg" alt="Detalhe de design de sobrancelhas"
+                                loading="lazy" decoding="async">
 
-                            <img
-                                src="assets/design-sobrancelhas.jpeg"
-                                alt="Detalhe de design de sobrancelhas"
-                                loading="lazy"
-                                decoding="async"
-                            >
-
-                            <span
-                                class="service-card__num"
-                                aria-hidden="true"
-                            >
+                            <span class="service-card__num" aria-hidden="true">
                                 02
                             </span>
 
@@ -750,57 +467,35 @@
                                 SOBRANCELHAS
                             </p>
 
-                            <h4>
-                                Design de Sobrancelhas
-                            </h4>
+                            <h4>Design de Sobrancelhas</h4>
 
                             <p>
-                                Modelagem personalizada
-                                das sobrancelhas para
-                                harmonizar o olhar e
-                                valorizar seus traços.
+                                Modelagem personalizada das
+                                sobrancelhas para harmonizar o olhar
+                                e valorizar seus traços.
                             </p>
 
                         </div>
 
                         <div class="service-card__bottom">
-
-                            <span>
-                                Valor sob consulta
-                            </span>
-
+                            <span>Valor sob consulta</span>
                             <a href="#contato" data-whatsapp>
                                 Consultar e agendar ↗
                             </a>
-
                         </div>
 
                     </article>
 
+                    <!-- DESIGN COM HENNA -->
 
-                    <!-- 03 - DESIGN COM HENNA -->
+                    <article class="service-card reveal" data-category="sobrancelhas">
 
-                    <article
-                        class="service-card reveal"
-                        data-category="sobrancelhas"
-                    >
+                        <div class="service-card__media has-photo" data-photo-slot="henna">
 
-                        <div
-                            class="service-card__media has-photo"
-                            data-photo-slot="henna"
-                        >
+                            <img src="assets/design-henna.jpeg" alt="Sobrancelhas com design e henna" loading="lazy"
+                                decoding="async">
 
-                            <img
-                                src="assets/design-henna.jpeg"
-                                alt="Sobrancelhas com design e henna"
-                                loading="lazy"
-                                decoding="async"
-                            >
-
-                            <span
-                                class="service-card__num"
-                                aria-hidden="true"
-                            >
+                            <span class="service-card__num" aria-hidden="true">
                                 03
                             </span>
 
@@ -812,57 +507,35 @@
                                 SOBRANCELHAS
                             </p>
 
-                            <h4>
-                                Design com Henna
-                            </h4>
+                            <h4>Design com Henna</h4>
 
                             <p>
-                                Design aliado à aplicação
-                                de henna para destacar
-                                visualmente o formato
+                                Design aliado à aplicação de henna
+                                para destacar visualmente o formato
                                 das sobrancelhas.
                             </p>
 
                         </div>
 
                         <div class="service-card__bottom">
-
-                            <span>
-                                Valor sob consulta
-                            </span>
-
+                            <span>Valor sob consulta</span>
                             <a href="#contato" data-whatsapp>
                                 Consultar e agendar ↗
                             </a>
-
                         </div>
 
                     </article>
 
+                    <!-- LIMPEZA DE PELE -->
 
-                    <!-- 04 - LIMPEZA DE PELE -->
+                    <article class="service-card reveal" data-category="pele">
 
-                    <article
-                        class="service-card reveal"
-                        data-category="pele"
-                    >
+                        <div class="service-card__media has-photo" data-photo-slot="limpeza">
 
-                        <div
-                            class="service-card__media has-photo"
-                            data-photo-slot="limpeza"
-                        >
+                            <img src="assets/limpeza-pele.jpeg" alt="Fotografia de tratamento de limpeza de pele"
+                                loading="lazy" decoding="async">
 
-                            <img
-                                src="assets/limpeza-pele.jpeg"
-                                alt="Fotografia de tratamento de limpeza de pele"
-                                loading="lazy"
-                                decoding="async"
-                            >
-
-                            <span
-                                class="service-card__num"
-                                aria-hidden="true"
-                            >
+                            <span class="service-card__num" aria-hidden="true">
                                 04
                             </span>
 
@@ -874,56 +547,34 @@
                                 CUIDADOS COM A PELE
                             </p>
 
-                            <h4>
-                                Limpeza de Pele
-                            </h4>
+                            <h4>Limpeza de Pele</h4>
 
                             <p>
-                                Um momento dedicado à
-                                higienização e ao cuidado
-                                estético da pele.
+                                Um momento dedicado à higienização
+                                e ao cuidado estético da pele.
                             </p>
 
                         </div>
 
                         <div class="service-card__bottom">
-
-                            <span>
-                                Valor sob consulta
-                            </span>
-
+                            <span>Valor sob consulta</span>
                             <a href="#contato" data-whatsapp>
                                 Consultar e agendar ↗
                             </a>
-
                         </div>
 
                     </article>
 
+                    <!-- CONSULTORIA DE SKINCARE -->
 
-                    <!-- 05 - CONSULTORIA SKINCARE -->
+                    <article class="service-card reveal" data-category="pele">
 
-                    <article
-                        class="service-card reveal"
-                        data-category="pele"
-                    >
+                        <div class="service-card__media has-photo" data-photo-slot="skincare">
 
-                        <div
-                            class="service-card__media has-photo"
-                            data-photo-slot="skincare"
-                        >
+                            <img src="assets/consultoria-skincare.jpeg" alt="Imagem da consultoria de skincare"
+                                loading="lazy" decoding="async">
 
-                            <img
-                                src="assets/consultoria-skincare.jpeg"
-                                alt="Imagem da consultoria de skincare"
-                                loading="lazy"
-                                decoding="async"
-                            >
-
-                            <span
-                                class="service-card__num"
-                                aria-hidden="true"
-                            >
+                            <span class="service-card__num" aria-hidden="true">
                                 05
                             </span>
 
@@ -935,9 +586,7 @@
                                 SKINCARE
                             </p>
 
-                            <h4>
-                                Consultoria de Skincare
-                            </h4>
+                            <h4>Consultoria de Skincare</h4>
 
                             <p>
                                 Orientações individualizadas
@@ -948,15 +597,10 @@
                         </div>
 
                         <div class="service-card__bottom">
-
-                            <span>
-                                Valor sob consulta
-                            </span>
-
+                            <span>Valor sob consulta</span>
                             <a href="#contato" data-whatsapp>
                                 Consultar e agendar ↗
                             </a>
-
                         </div>
 
                     </article>
@@ -967,16 +611,11 @@
 
         </section>
 
-
-        <!-- =====================================
+        <!-- ======================================
              03 - GALERIA
-             ===================================== -->
+             ====================================== -->
 
-        <section
-            class="section gallery"
-            id="galeria"
-            aria-labelledby="galleryTitle"
-        >
+        <section class="section gallery" id="galeria" aria-labelledby="galleryTitle">
 
             <div class="container">
 
@@ -987,69 +626,42 @@
                     </p>
 
                     <h2 id="galleryTitle">
-
                         Detalhes que fazem a
                         <em>diferença.</em>
-
                     </h2>
 
                     <p>
                         Alguns dos cuidados realizados,
-                        apresentados com carinho em
-                        cada detalhe.
+                        apresentados com carinho
+                        em cada detalhe.
                     </p>
 
                 </div>
 
-
                 <div class="gallery__grid">
 
-                    <div
-                        class="gallery__item reveal has-photo"
-                        data-photo-slot="resultado-1"
-                    >
+                    <div class="gallery__item reveal has-photo" data-photo-slot="resultado-1">
 
-                        <img
-                            src="assets/brow-lamination.jpeg"
-                            alt="Fotografia de resultado de Brow Lamination"
-                            loading="lazy"
-                            decoding="async"
-                        >
+                        <img src="assets/brow-lamination.jpeg" alt="Fotografia de resultado de Brow Lamination"
+                            loading="lazy" decoding="async">
 
                     </div>
 
+                    <div class="gallery__item reveal has-photo" data-photo-slot="resultado-2">
 
-                    <div
-                        class="gallery__item reveal has-photo"
-                        data-photo-slot="resultado-2"
-                    >
-
-                        <img
-                            src="assets/design-henna.jpeg"
-                            alt="Fotografia de resultado de design com henna"
-                            loading="lazy"
-                            decoding="async"
-                        >
+                        <img src="assets/design-henna.jpeg" alt="Fotografia de resultado de design com henna"
+                            loading="lazy" decoding="async">
 
                     </div>
 
+                    <div class="gallery__item reveal has-photo" data-photo-slot="resultado-3">
 
-                    <div
-                        class="gallery__item reveal has-photo"
-                        data-photo-slot="resultado-3"
-                    >
-
-                        <img
-                            src="assets/limpeza-pele.jpeg"
-                            alt="Fotografia de limpeza de pele"
-                            loading="lazy"
-                            decoding="async"
-                        >
+                        <img src="assets/limpeza-pele.jpeg" alt="Fotografia de limpeza de pele" loading="lazy"
+                            decoding="async">
 
                     </div>
 
                 </div>
-
 
                 <p class="gallery__note">
                     As fotografias mostram exemplos de
@@ -1061,51 +673,32 @@
 
         </section>
 
-
-        <!-- =====================================
+        <!-- ======================================
              04 - NOSSO ESPAÇO
-             ===================================== -->
+             ====================================== -->
 
-        <section
-            class="section studio"
-            id="espaco"
-            aria-labelledby="studioTitle"
-        >
+        <section class="section studio" id="espaco" aria-labelledby="studioTitle">
 
             <div class="container studio__grid">
 
                 <div class="studio__photos reveal">
 
-                    <!-- FOTO PRINCIPAL -->
+                    <!-- FOTOGRAFIA PRINCIPAL -->
 
-                    <div
-                        class="studio__photo studio__photo--main has-photo"
-                        data-photo-slot="espaco-principal"
-                    >
+                    <div class="studio__photo studio__photo--main has-photo" data-photo-slot="espaco-principal">
 
-                        <img
-                            src="assets/espaco-principal.jpeg"
-                            alt="Sala de atendimento da Gabrielle Silva Estetista"
-                            loading="lazy"
-                            decoding="async"
-                        >
+                        <img src="assets/espaco-principal.jpeg" alt="Sala de atendimento da Gabrielle Silva Estetista"
+                            loading="lazy" decoding="async">
 
                     </div>
 
-
                     <!-- IMAGEM SECUNDÁRIA -->
 
-                    <div
-                        class="studio__photo studio__photo--detail has-photo"
-                        data-photo-slot="espaco-detalhe"
-                    >
+                    <div class="studio__photo studio__photo--detail has-photo" data-photo-slot="espaco-detalhe">
 
-                        <img
-                            src="assets/espaco-detalhe.png"
-                            alt="Imagem ilustrativa inspirada em detalhes de uma sala de estética"
-                            loading="lazy"
-                            decoding="async"
-                        >
+                        <img src="assets/espaco-detalhe.png"
+                            alt="Imagem ilustrativa de detalhes de uma sala de estética" loading="lazy"
+                            decoding="async">
 
                         <span class="studio__illustration-badge">
                             Imagem ilustrativa
@@ -1113,17 +706,12 @@
 
                     </div>
 
-
-                    <div
-                        class="studio__stamp"
-                        aria-hidden="true"
-                    >
+                    <div class="studio__stamp" aria-hidden="true">
                         GS
                         <small>ESTÉTICA</small>
                     </div>
 
                 </div>
-
 
                 <div class="studio__content reveal">
 
@@ -1132,10 +720,8 @@
                     </p>
 
                     <h2 id="studioTitle">
-
                         Um lugar para o seu
                         <em>momento de cuidado.</em>
-
                     </h2>
 
                     <p>
@@ -1152,20 +738,12 @@
                         para compor esta apresentação.
                     </p>
 
-                    <!-- LINK DIRETO PARA A ROTA -->
-
-                    <a
-                        class="text-link"
+                    <a class="text-link"
                         href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Estado%20da%20Bahia%2C%20337%2C%20Salto%2C%20SP%2C%20Brasil"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
+                        target="_blank" rel="noopener noreferrer">
 
                         Veja como chegar
-
-                        <span aria-hidden="true">
-                            ↗
-                        </span>
+                        <span aria-hidden="true">↗</span>
 
                     </a>
 
@@ -1175,33 +753,20 @@
 
         </section>
 
-
-        <!-- =====================================
+        <!-- ======================================
              05 - SOBRE A GABRIELLE
-             ===================================== -->
+             ====================================== -->
 
-        <section
-            class="section about"
-            id="sobre"
-            aria-labelledby="aboutTitle"
-        >
+        <section class="section about" id="sobre" aria-labelledby="aboutTitle">
 
             <div class="container about__grid">
 
-                <div
-                    class="about__picture reveal has-photo"
-                    data-photo-slot="retrato-gabrielle"
-                >
+                <div class="about__picture reveal has-photo" data-photo-slot="retrato-gabrielle">
 
-                    <img
-                        src="assets/gabrielle-retrato.jpeg"
-                        alt="Retrato de Gabrielle Silva, profissional de estética"
-                        loading="lazy"
-                        decoding="async"
-                    >
+                    <img src="assets/gabrielle-retrato.jpeg" alt="Retrato de Gabrielle Silva, profissional de estética"
+                        loading="lazy" decoding="async">
 
                 </div>
-
 
                 <div class="about__content reveal">
 
@@ -1210,11 +775,8 @@
                     </p>
 
                     <h2 id="aboutTitle">
-
                         Mais que beleza.
-
                         <em>Um momento seu.</em>
-
                     </h2>
 
                     <p>
@@ -1233,26 +795,15 @@
                     </p>
 
                     <div class="about__tags">
-
                         <span>✦ Sobrancelhas</span>
-
                         <span>✦ Pele</span>
-
                         <span>✦ Skincare</span>
-
                     </div>
 
-                    <a
-                        class="button button--primary"
-                        href="#contato"
-                        data-whatsapp
-                    >
+                    <a class="button button--primary" href="#contato" data-whatsapp>
 
                         Consultar atendimento
-
-                        <span aria-hidden="true">
-                            ↗
-                        </span>
+                        <span aria-hidden="true">↗</span>
 
                     </a>
 
@@ -1262,21 +813,13 @@
 
         </section>
 
+        <!-- ======================================
+             06 - LOCALIZAÇÃO
+             ====================================== -->
 
-        <!-- =====================================
-             06 - LOCALIZAÇÃO CORRIGIDA
-             ===================================== -->
-
-        <section
-            class="section location"
-            id="localizacao"
-            aria-labelledby="locationTitle"
-        >
+        <section class="section location" id="localizacao" aria-labelledby="locationTitle">
 
             <div class="container location__grid">
-
-
-                <!-- INFORMAÇÕES DO ENDEREÇO -->
 
                 <div class="location__content reveal">
 
@@ -1285,38 +828,26 @@
                     </p>
 
                     <h2 id="locationTitle">
-
                         Seu momento de cuidado
-
                         <em>começa aqui.</em>
-
                     </h2>
 
                     <p>
-                        Nosso espaço de atendimento
-                        fica em Salto, São Paulo.
-                        Confira a região no mapa
-                        e combine seu horário
-                        com antecedência.
+                        Nosso espaço de atendimento fica
+                        em Salto, São Paulo. Confira a
+                        região no mapa e combine seu
+                        horário com antecedência.
                     </p>
-
-
-                    <!-- CARTÃO DO ENDEREÇO -->
 
                     <div class="location__address-card">
 
-                        <span
-                            class="location__address-icon"
-                            aria-hidden="true"
-                        >
+                        <span class="location__address-icon" aria-hidden="true">
                             ⌖
                         </span>
 
                         <div class="location__address-info">
 
-                            <span>
-                                ONDE ESTAMOS
-                            </span>
+                            <span>ONDE ESTAMOS</span>
 
                             <address id="enderecoEstudio">
                                 Rua Estado da Bahia, 337,
@@ -1331,125 +862,71 @@
 
                     </div>
 
-
-                    <!-- BOTÕES -->
-
                     <div class="location__actions">
 
+                        <!-- ROTA NO GOOGLE MAPS -->
 
-                        <!-- ROTA DIRETA PELO GOOGLE MAPS -->
-
-                        <a
-                            id="comoChegar"
-                            class="button button--primary"
+                        <a id="comoChegar" class="button button--primary"
                             href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Estado%20da%20Bahia%2C%20337%2C%20Salto%2C%20SP%2C%20Brasil"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
+                            target="_blank" rel="noopener noreferrer">
 
                             Como chegar
-
-                            <span aria-hidden="true">
-                                ↗
-                            </span>
+                            <span aria-hidden="true">↗</span>
 
                         </a>
 
+                        <!-- WHATSAPP -->
 
-                        <!-- AGENDAMENTO -->
-
-                        <a
-                            class="button button--outline"
-                            href="#contato"
-                            data-whatsapp
-                        >
+                        <a class="button button--outline" href="#contato" data-whatsapp>
 
                             Falar com Gabrielle
-
-                            <span aria-hidden="true">
-                                ↗
-                            </span>
+                            <span aria-hidden="true">↗</span>
 
                         </a>
 
                     </div>
 
-
-                    <p
-                        class="location__tip"
-                        id="locationTip"
-                    >
-
+                    <p class="location__tip" id="locationTip">
                         Confirme o endereço e o horário
                         do atendimento com a Gabrielle
                         antes da visita.
-
                     </p>
 
                 </div>
 
-
-                <!-- GOOGLE MAPS -->
+                <!-- MAPA INCORPORADO -->
 
                 <div class="location__map-card reveal">
 
-                    <!-- CABEÇALHO DO MAPA -->
-
                     <div class="location__map-header">
 
-                        <span
-                            class="location__pin"
-                            aria-hidden="true"
-                        >
+                        <span class="location__pin" aria-hidden="true">
                             ⌖
                         </span>
 
                         <div>
-
-                            <strong>
-                                Gabrielle Silva Estetista
-                            </strong>
-
-                            <small>
-                                Salto · São Paulo
-                            </small>
-
+                            <strong>Gabrielle Silva Estetista</strong>
+                            <small>Salto · São Paulo</small>
                         </div>
 
                     </div>
 
-
-                    <!-- MAPA INCORPORADO -->
-
                     <div class="location__map-frame">
 
-                        <iframe
-                            id="mapaGabrielle"
-                            title="Mapa do endereço informado para Gabrielle Silva Estetista"
+                        <iframe id="mapaGabrielle" title="Mapa do endereço informado para Gabrielle Silva Estetista"
                             src="https://www.google.com/maps?q=Rua%20Estado%20da%20Bahia%2C%20337%2C%20Salto%2C%20SP%2C%20Brasil&amp;z=16&amp;output=embed"
-                            width="100%"
-                            height="370"
-                            style="border: 0;"
-                            loading="lazy"
-                            referrerpolicy="strict-origin-when-cross-origin"
-                            allowfullscreen
-                        >
+                            width="100%" height="370" style="border: 0;" loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
                         </iframe>
 
                     </div>
-
-
-                    <!-- ALTERNATIVA CASO O MAPA FALHE -->
 
                     <p class="location__map-fallback">
 
                         Se o mapa não carregar,
 
-                        <a
-                            href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Estado%20da%20Bahia%2C%20337%2C%20Salto%2C%20SP%2C%20Brasil"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
+                        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Estado%20da%20Bahia%2C%20337%2C%20Salto%2C%20SP%2C%20Brasil"
+                            target="_blank" rel="noopener noreferrer">
 
                             abra a rota diretamente
                             no Google Maps ↗
@@ -1458,23 +935,15 @@
 
                     </p>
 
-
-                    <!-- RODAPÉ DO MAPA -->
-
                     <div class="location__map-footer">
 
-                        <span
-                            class="location__status-dot"
-                            aria-hidden="true"
-                        ></span>
+                        <span class="location__status-dot" aria-hidden="true"></span>
 
                         <span>
                             Mapa interativo · Google Maps
                         </span>
 
-                        <span aria-hidden="true">
-                            ↗
-                        </span>
+                        <span aria-hidden="true">↗</span>
 
                     </div>
 
@@ -1484,31 +953,21 @@
 
         </section>
 
+        <!-- ======================================
+             07 - CONTATO
+             ====================================== -->
 
-        <!-- =====================================
-             07 - CONTATO E AGENDAMENTO
-             ===================================== -->
-
-        <section
-            class="contact"
-            id="contato"
-            aria-labelledby="contactTitle"
-        >
+        <section class="contact" id="contato" aria-labelledby="contactTitle">
 
             <div class="container contact__inner reveal">
 
                 <p class="eyebrow eyebrow--light">
-
                     GABRIELLE SILVA ESTETICISTA
-
                 </p>
 
                 <h2 id="contactTitle">
-
                     Reserve um momento
-
                     <em>para você.</em>
-
                 </h2>
 
                 <p>
@@ -1517,17 +976,10 @@
                     sobre os procedimentos.
                 </p>
 
-                <a
-                    class="button button--light"
-                    href="#contato"
-                    data-whatsapp
-                >
+                <a class="button button--light" href="#contato" data-whatsapp>
 
                     Agendar pelo WhatsApp
-
-                    <span aria-hidden="true">
-                        ↗
-                    </span>
+                    <span aria-hidden="true">↗</span>
 
                 </a>
 
@@ -1542,10 +994,9 @@
 
     </main>
 
-
-    <!-- =========================================
+    <!-- ======================================
          08 - RODAPÉ
-         ========================================= -->
+         ====================================== -->
 
     <footer class="footer">
 
@@ -1553,32 +1004,17 @@
 
             <div class="footer__grid">
 
-                <!-- MARCA -->
-
                 <div>
 
-                    <a
-                        class="brand brand--light"
-                        href="#inicio"
-                    >
+                    <a class="brand brand--light" href="#inicio">
 
-                        <span
-                            class="brand__monogram"
-                            aria-hidden="true"
-                        >
+                        <span class="brand__monogram" aria-hidden="true">
                             ✦
                         </span>
 
                         <span class="brand__names">
-
-                            <strong>
-                                Gabrielle Silva
-                            </strong>
-
-                            <small>
-                                ESTETICISTA
-                            </small>
-
+                            <strong>Gabrielle Silva</strong>
+                            <small>ESTETICISTA</small>
                         </span>
 
                     </a>
@@ -1590,41 +1026,24 @@
 
                 </div>
 
-
-                <!-- NAVEGAÇÃO -->
-
                 <div>
 
-                    <h3>
-                        Navegação
-                    </h3>
+                    <h3>Navegação</h3>
 
                     <a href="#inicio">Início</a>
-
                     <a href="#servicos">Serviços</a>
-
                     <a href="#galeria">Galeria</a>
-
                     <a href="#espaco">Nosso espaço</a>
-
                     <a href="#sobre">Sobre</a>
-
                     <a href="#localizacao">Localização</a>
 
                 </div>
 
-
-                <!-- ATENDIMENTO -->
-
                 <div>
 
-                    <h3>
-                        Atendimento
-                    </h3>
+                    <h3>Atendimento</h3>
 
-                    <p>
-                        Salto, São Paulo
-                    </p>
+                    <p>Salto, São Paulo</p>
 
                     <p>
                         Consulte os horários disponíveis
@@ -1635,17 +1054,12 @@
 
             </div>
 
-
             <div class="footer__bottom">
 
                 <small>
-
                     © <span id="currentYear">2026</span>
-
                     Gabrielle Silva Estetista.
-
                     Todos os direitos reservados.
-
                 </small>
 
                 <a href="#inicio">
@@ -1658,42 +1072,25 @@
 
     </footer>
 
-
-    <!-- =========================================
+    <!-- ======================================
          09 - NOTIFICAÇÕES
-         ========================================= -->
+         ====================================== -->
 
-    <div
-        class="toast"
-        id="siteToast"
-        role="status"
-        aria-live="polite"
-        hidden
-    ></div>
+    <div class="toast" id="siteToast" role="status" aria-live="polite" hidden>
+    </div>
 
-
-    <!-- =========================================
+    <!-- ======================================
          10 - WHATSAPP FLUTUANTE
-         ========================================= -->
+         ====================================== -->
 
-    <a
-        class="whatsapp-float"
-        href="#contato"
-        data-whatsapp
-        aria-label="Falar com Gabrielle pelo WhatsApp"
-        title="Falar pelo WhatsApp"
-    >
+    <a class="whatsapp-float" href="#contato" data-whatsapp aria-label="Falar com Gabrielle pelo WhatsApp"
+        title="Falar pelo WhatsApp">
 
-        <svg
-            viewBox="0 0 32 32"
-            aria-hidden="true"
-            focusable="false"
-        >
+        <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
 
-            <path
-                fill="currentColor"
-                d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.7-1.8A13 13 0 1 0 16 3Zm0 23.5a10.4 10.4 0 0 1-5.3-1.4l-.4-.3-4 .9 1-3.8-.3-.4A10.5 10.5 0 1 1 16 26.5Zm5.9-7.7c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.7.2-.2.4-.8 1.1-1 1.3-.2.2-.3.3-.6.1-.4-.2-1.5-.5-2.8-1.7-1-.9-1.7-2-1.9-2.4-.2-.3 0-.5.2-.7l.5-.6c.2-.2.3-.4.4-.6.1-.2.1-.4 0-.6-.1-.2-.7-1.8-1-2.4-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 3 0 1.8 1.3 3.5 1.5 3.7.2.2 2.5 3.8 6.1 5.3.9.4 1.6.6 2.1.7.9.3 1.7.2 2.3.2.7-.1 2-.8 2.2-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4Z"
-            ></path>
+            <path fill="currentColor"
+                d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.7-1.8A13 13 0 1 0 16 3Zm0 23.5a10.4 10.4 0 0 1-5.3-1.4l-.4-.3-4 .9 1-3.8-.3-.4A10.5 10.5 0 1 1 16 26.5Zm5.9-7.7c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.7.2-.2.4-.8 1.1-1 1.3-.2.2-.3.3-.6.1-.4-.2-1.5-.5-2.8-1.7-1-.9-1.7-2-1.9-2.4-.2-.3 0-.5.2-.7l.5-.6c.2-.2.3-.4.4-.6.1-.2.1-.4 0-.6-.1-.2-.7-1.8-1-2.4-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 3 0 1.8 1.3 3.5 1.5 3.7.2.2 2.5 3.8 6.1 5.3.9.4 1.6.6 2.1.7.9.3 1.7.2 2.3.2.7-.1 2-.8 2.2-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4Z">
+            </path>
 
         </svg>
 
@@ -1704,4 +1101,5 @@
     </a>
 
 </body>
+
 </html>
